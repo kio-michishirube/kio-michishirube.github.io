@@ -182,6 +182,46 @@
     }
     .legacy-anchor{display:block;scroll-margin-top:94px}
     @media(max-width:850px){.legacy-anchor{scroll-margin-top:0}}
+  
+    /* Experience, customer feedback, and frequently asked questions. */
+    .trust-wrap{max-width:1120px;margin-inline:auto}
+    .trust-heading{text-align:center;margin:0 auto 42px}
+    .trust-heading p{font-size:14px;line-height:2;color:#62675d;margin:12px 0 0}
+    .trust-heading .section-title{margin-top:12px}
+    .experience-section{background:var(--white);padding-block:85px}
+    .experience-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin:auto;list-style:none;padding:0}
+    .experience-item{position:relative;border:1px solid #d7ccae;padding:25px 23px 26px;background:var(--paper);min-width:0}
+    .experience-item:before{content:"";position:absolute;inset:0 0 auto;height:2px;background:var(--gold)}
+    .experience-number{font-family:var(--display);font-size:28px;color:#9a8050;line-height:1;letter-spacing:.05em;margin-bottom:18px}
+    .experience-period{font-size:12px;font-weight:600;letter-spacing:.08em;color:#687c65}
+    .experience-item h3{font-family:var(--serif);font-size:17px;font-weight:600;color:var(--ink);line-height:1.8;margin:7px 0 12px;letter-spacing:.03em}
+    .experience-item p{margin:0;color:#515b50;font-size:14px;line-height:2;overflow-wrap:anywhere}
+    .experience-present{text-align:center;max-width:780px;margin:30px auto 0;color:#515b50;font-size:14px;line-height:2.1}
+    .experience-present strong{font-weight:600;color:var(--green)}
+    .voices-section{background:var(--cream);padding-block:92px}
+    .voices-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:stretch;max-width:940px;margin-inline:auto}
+    .voice-card{margin:0;padding:30px 30px 24px;border:1px solid #d7ccae;border-top:2px solid var(--gold);background:var(--white);display:flex;flex-direction:column;min-width:0}
+    .voice-card:before{content:"“";font-family:var(--display);font-size:54px;line-height:.8;color:#a78b55;margin:0 0 12px}
+    .voice-card blockquote{margin:0 0 20px;font-family:var(--serif);font-size:15px;line-height:2.05;color:var(--ink);white-space:pre-line;overflow-wrap:anywhere}
+    .voice-card figcaption{font-size:12px;color:#62685b;padding-top:14px;border-top:1px solid var(--line);margin-top:auto;letter-spacing:.05em;text-align:right}
+    .voice-note{text-align:center;margin:25px 0 0;color:#62685b;font-size:11px;line-height:1.85}
+    .faq-section{background:var(--white);padding-block:92px}
+    .faq-list{max-width:850px;margin:auto;border-top:1px solid var(--line)}
+    .faq-item{border-bottom:1px solid var(--line)}
+    .faq-item summary{display:flex;gap:14px;align-items:center;list-style:none;cursor:pointer;padding:23px 5px;font-family:var(--serif);font-weight:600;font-size:16px;line-height:1.8;color:var(--ink)}
+    .faq-item summary::-webkit-details-marker{display:none}
+    .faq-item summary::marker{content:""}
+    .faq-item summary:before{content:"Q.";font-family:var(--display);color:#9c8149;font-size:27px;line-height:1;flex:none}
+    .faq-item summary:after{content:"+";font-family:var(--display);color:var(--green);font-size:25px;line-height:1;margin-left:auto;flex:none}
+    .faq-item[open] summary:after{content:"−"}
+    .faq-item summary:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+    .faq-answer{margin:0 30px 23px 41px;color:#515b50;font-size:14px;line-height:2.05;overflow-wrap:anywhere}
+    .faq-answer a{text-decoration:underline;text-underline-offset:4px;color:var(--green);font-weight:500}
+    .faq-actions{text-align:center;margin-top:33px}
+    @media(max-width:1050px){.experience-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:850px){.experience-section,.voices-section,.faq-section{padding-block:68px}.trust-heading{margin-bottom:30px}.voices-grid{grid-template-columns:1fr;gap:14px}.experience-item{padding:23px 18px}.voice-card{padding:23px 22px}.faq-item summary{font-size:15px;padding:19px 3px;gap:10px}.faq-answer{margin-left:34px;margin-right:8px}.faq-item summary:before{font-size:24px}}
+    @media(max-width:530px){.experience-grid{grid-template-columns:1fr;gap:14px}.experience-item{padding:22px 20px 22px 72px}.experience-number{position:absolute;left:21px;top:24px;font-size:25px;margin:0}.experience-item h3{margin:4px 0 7px}.experience-present{text-align:left}.trust-heading p{font-size:13px}}
+
   </style>
 </head>
 <body>
@@ -236,6 +276,19 @@
       <figure class="profile-photo"><img src="assets/kio-portrait.webp" alt="着物姿の占術士 祈緒の後ろ姿" width="787" height="1400" loading="lazy"></figure>
       <div class="profile-copy"><div class="eyebrow">ABOUT THE READER</div><h2 class="section-title reader-heading"><span class="reader-role">占術士</span><span class="reader-name"><em>祈緒</em>（きお）</span></h2><div class="name">ASCENDANT JUNO</div><p>タロット、ルノルマン、数秘術、四柱推命、西洋占星術、ルーンなどを用いて、<br>気持ちや状況を多角的に読み解きます。</p><p>上品でやさしい空気の中で、安心してお話しいただける時間を大切にしています。</p><p>北九州市・水巻町・中間市を中心とした対面鑑定と、オンライン鑑定を行っています。</p><p>出店情報や最新の受付状況は、各予約ページ・SNSでご案内します。</p><div class="profile-tags"><span>タロット</span><span>ルノルマン</span><span>数秘術</span><span>四柱推命</span><span>西洋占星術</span><span>ルーン</span></div></div>
     </section>
+
+    <section class="section experience-section" id="experience" aria-labelledby="experience-title">
+      <div class="trust-wrap">
+        <div class="trust-heading"><div class="eyebrow">READING EXPERIENCE</div><h2 class="section-title" id="experience-title">鑑定実績・経歴</h2><p>タロットとの出会いから、これまでの歩み。</p></div>
+        <ol class="experience-grid">
+          <li class="experience-item"><div class="experience-number" aria-hidden="true">01</div><div class="experience-period">幼少期</div><h3>タロットとの出会い</h3><p>小学5年生で初めてタロットカードに触れる。</p></li>
+          <li class="experience-item"><div class="experience-number" aria-hidden="true">02</div><div class="experience-period">オンライン鑑定</div><h3>占い活動を本格的に開始</h3><p>身近な方への無償鑑定を経て、オンラインで有料鑑定を開始。</p></li>
+          <li class="experience-item"><div class="experience-number" aria-hidden="true">03</div><div class="experience-period">対面鑑定</div><h3>占い館でデビュー</h3><p>SNSでの活動をきっかけにスカウトを受け、占い館で正式に対面鑑定を始める。</p></li>
+          <li class="experience-item"><div class="experience-number" aria-hidden="true">04</div><div class="experience-period">LINE占い</div><h3>オンラインでの鑑定経験</h3><p>LINE占いの占い師として所属し、デビューから1か月でグレードアップ。</p></li>
+        </ol>
+        <p class="experience-present"><strong>現在</strong>は、北九州市・水巻町・中間市を中心とした対面鑑定やイベント出店、オンライン鑑定を通して、お一人おひとりのご相談に向き合っています。</p>
+      </div>
+    </section>
     <section class="section menu-section" id="menu">
       <div class="center-heading"><div class="eyebrow">READING MENU</div><h2 class="section-title">鑑定メニュー</h2><p>今の気持ちやご相談に合わせてお選びください。</p></div>
       <div class="menu-grid">
@@ -247,6 +300,35 @@
     <section class="section reading-flow">
       <figure class="flow-art"><img src="assets/tarot-editorial-illustration.webp" alt="草花と星々に囲まれた、金と深緑のアール・ヌーヴォー調タロットカード"><figcaption>A MOMENT OF REFLECTION</figcaption></figure>
       <div><div class="eyebrow">HOW WE READ</div><h2 class="section-title">鑑定の時間を、<br>あなたらしく。</h2><p style="font-size:14px;color:#62645b;line-height:2.3">お話を伺いながら、必要な占術を組み合わせて読み解きます。</p><p style="font-size:14px;color:#62645b;line-height:2.3">話すことを急かしたり、無理に結論を出したりはしません。</p><ul class="flow-list"><li><b>01</b><span>気になっていることを、話せる範囲でお聞かせください。</span></li><li><b>02</b><span>カードや命術から、今の状況や気持ちを一緒に整理します。</span></li><li><b>03</b><span>あなたが納得できる次の一歩を考えていきます。</span></li></ul><a class="button primary flow-book" href="#booking">鑑定を予約する</a></div>
+    </section>
+
+    <section class="section voices-section" id="voices" aria-labelledby="voices-title">
+      <div class="trust-wrap">
+        <div class="trust-heading"><div class="eyebrow">VOICES FROM CLIENTS</div><h2 class="section-title" id="voices-title">お客様からの声</h2><p>これまで鑑定を受けてくださったお客様からいただいた感想の一部をご紹介します。</p></div>
+        <div class="voices-grid">
+          <figure class="voice-card"><blockquote>優しく、分かりやすく説明してくださり、不安だった部分をちゃんとわかった上で占ってくださり、ありがとうございました</blockquote><figcaption>30代女性</figcaption></figure>
+          <figure class="voice-card"><blockquote>気持ちに優しく寄り添っていただき、たくさんのメッセージも送ってくださり嬉しかったです</blockquote><figcaption>50代女性</figcaption></figure>
+          <figure class="voice-card"><blockquote>こんな柔らかな印象の占い師さんがいるのかと驚くほどです。
+悩んでいる人にこそおすすめな方だと思いました</blockquote><figcaption>40代女性</figcaption></figure>
+          <figure class="voice-card"><blockquote>先生に相談してよかったです！また次の報告があるときに来ます！ありがとうございました！</blockquote><figcaption>20代女性</figcaption></figure>
+        </div>
+        <p class="voice-note">※以前のプロフィールに掲載していた感想から抜粋しています。個人の感想であり、鑑定結果を保証するものではありません。</p>
+      </div>
+    </section>
+
+    <section class="section faq-section" id="faq" aria-labelledby="faq-title">
+      <div class="trust-wrap">
+        <div class="trust-heading"><div class="eyebrow">FREQUENTLY ASKED QUESTIONS</div><h2 class="section-title" id="faq-title">よくある質問</h2><p>鑑定の前に、気になることをご確認ください。</p></div>
+        <div class="faq-list">
+          <details class="faq-item"><summary>どのような相談ができますか？</summary><p class="faq-answer">恋愛や相性、結婚・復縁、仕事や転職、人間関係、これからの運勢、ペットの気持ちなど、幅広いご相談を承っています。身近な方には話しづらいことも、どうぞお気軽にお話しください。</p></details>
+          <details class="faq-item"><summary>占いが初めてでも大丈夫ですか？</summary><p class="faq-answer">もちろんです。お話ししたいことがまとまっていなくても大丈夫です。気になっていることを、話せる範囲でお聞かせください。</p></details>
+          <details class="faq-item"><summary>占術は自分で選ぶ必要がありますか？</summary><p class="faq-answer">ご相談に合わせて、タロットやルノルマン、数秘術、四柱推命、西洋占星術、ルーンなど、必要な占術を組み合わせて読み解きます。</p></details>
+          <details class="faq-item"><summary>LGBTQの方も相談できますか？</summary><p class="faq-answer">はい。これまでにもLGBTQの方からご相談をいただいております。性別やセクシュアリティにかかわらず、どうぞ安心してお話しください。</p></details>
+          <details class="faq-item"><summary>鑑定の料金や時間はどこで確認できますか？</summary><p class="faq-answer">クイック鑑定は20分2,000円、通常鑑定は3,000円、じっくり鑑定は6,000円です。各プランの詳細は<a href="#menu">鑑定メニュー</a>と各予約ページでご確認ください。</p></details>
+          <details class="faq-item"><summary>鑑定の予約はどこからできますか？</summary><p class="faq-answer">いちょうの湯での対面鑑定はtol、イベント出店時の鑑定はMOSHからご予約いただけます。<a href="#booking">鑑定場所・ご予約</a>から、ご希望の会場をお選びください。</p></details>
+        </div>
+        <div class="faq-actions"><a class="button primary" href="#booking">鑑定を予約する</a></div>
+      </div>
     </section>
     <span id="schedule" class="legacy-anchor" aria-hidden="true"></span>
     <span id="reserve" class="legacy-anchor" aria-hidden="true"></span>
