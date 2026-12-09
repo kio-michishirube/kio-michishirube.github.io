@@ -228,6 +228,24 @@
     .experience-highlight p{margin:0;font-size:14px;color:#515b50;line-height:2.1;overflow-wrap:anywhere}
     @media(max-width:850px){.experience-highlight{grid-template-columns:1fr;gap:12px;padding:22px 22px}.experience-highlight-label h3{font-size:18px}}
 
+  
+    /* Official social links: secondary to the main reservation flow. */
+    .social-section{background:var(--paper);padding-block:64px;text-align:center}
+    .social-section .trust-heading{margin-bottom:24px}
+    .social-section .trust-heading .section-title{font-size:clamp(24px,3vw,30px)}
+    .social-links{max-width:840px;margin:0 auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    .social-link{display:flex;align-items:center;gap:16px;min-width:0;padding:20px 24px;background:var(--white);border:1px solid #cdbb91;text-align:left;color:var(--green);transition:background .2s,border-color .2s,transform .2s;line-height:1.4}
+    .social-link:hover{background:#ede8dc;border-color:#ae945d;transform:translateY(-2px)}
+    .social-link:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+    .social-symbol{width:49px;height:49px;display:grid;place-items:center;color:#9b7f49;border:1px solid #cdbb91;border-radius:50%;flex:none}
+    .social-symbol svg{width:27px;height:27px;display:block}
+    .social-link-copy{display:flex;flex:1;flex-direction:column;min-width:0;gap:4px}
+    .social-link-name{font-family:var(--serif);font-size:19px;font-weight:600;letter-spacing:.04em}
+    .social-link-detail{font-family:var(--sans);font-size:12px;color:#626b5e;line-height:1.65}
+    .social-link-arrow{font-family:var(--display);font-size:22px;font-weight:500;color:#a58a55;margin-left:auto;flex:none}
+    @media(max-width:850px){.social-section{padding-block:48px}.social-links{grid-template-columns:1fr;max-width:460px;gap:12px}.social-link{padding:17px 18px;gap:13px}.social-symbol{width:43px;height:43px}.social-symbol svg{width:24px;height:24px}.social-link-name{font-size:18px}.social-link-detail{font-size:12px}}
+    @media(prefers-reduced-motion:reduce){.social-link{transition:none}.social-link:hover{transform:none}}
+
   </style>
 </head>
 <body>
@@ -321,13 +339,13 @@
       <div class="trust-wrap">
         <div class="trust-heading"><div class="eyebrow">VOICES FROM CLIENTS</div><h2 class="section-title" id="voices-title">お客様からの声</h2><p>これまで鑑定を受けてくださったお客様からいただいた感想の一部をご紹介します。</p></div>
         <div class="voices-grid">
-          <figure class="voice-card"><blockquote>言葉がとてもわかりやすく、次々と見てもらえて大満足です！！</blockquote><figcaption>LINE占いでのご感想</figcaption></figure>
-          <figure class="voice-card"><blockquote>丁寧にみていただきありがとうございました。不安なことばかりですが、彼とも自分とも向き合ってみようと思います。</blockquote><figcaption>LINE占いでのご感想</figcaption></figure>
-          <figure class="voice-card"><blockquote>彼のいいところ、人知れず頑張っているところもよくみえてお話くださって嬉しかったです。そうそうそれが彼なんです！そんな気持ちでした。</blockquote><figcaption>LINE占いでのご感想</figcaption></figure>
+          <figure class="voice-card"><blockquote>言葉がとてもわかりやすく、次々と見てもらえて大満足です！！</blockquote><figcaption>匿名のお客様</figcaption></figure>
+          <figure class="voice-card"><blockquote>丁寧にみていただきありがとうございました。不安なことばかりですが、彼とも自分とも向き合ってみようと思います。</blockquote><figcaption>女性のお客様</figcaption></figure>
+          <figure class="voice-card"><blockquote>彼のいいところ、人知れず頑張っているところもよくみえてお話くださって嬉しかったです。そうそうそれが彼なんです！そんな気持ちでした。</blockquote><figcaption>匿名のお客様</figcaption></figure>
           <figure class="voice-card"><blockquote>こんな柔らかな印象の占い師さんがいるのかと驚くほどです。
 悩んでいる人にこそおすすめな方だと思いました</blockquote><figcaption>40代女性</figcaption></figure>
         </div>
-        <p class="voice-note">※LINE占いなどで過去にいただいた感想の一部を、個人が特定されないよう抜粋して掲載しています。個人の感想であり、鑑定結果を保証するものではありません。</p>
+        <p class="voice-note">※過去にいただいた感想の一部を、個人が特定されないよう抜粋して掲載しています。個人の感想であり、鑑定結果を保証するものではありません。</p>
       </div>
     </section>
 
@@ -368,6 +386,22 @@
         </article>
       </div>
       <a class="booking-back" href="#menu">鑑定メニューをもう一度確認する</a>
+    </section>
+
+    <section class="section social-section" id="social" aria-labelledby="social-title">
+      <div class="trust-wrap">
+        <div class="trust-heading"><div class="eyebrow">FOLLOW &amp; CONTACT</div><h2 class="section-title" id="social-title">SNS・お問い合わせ</h2><p>最新のお知らせや鑑定に関するお問い合わせはこちらから。</p></div>
+        <div class="social-links">
+          <a class="social-link" href="https://www.instagram.com/communicator.kio?cnvx=MW15Zmh2Nm00dXNhaQ==" target="_blank" rel="noopener noreferrer" aria-label="Instagramで出店情報・最新のお知らせを見る（新しいタブ）">
+            <span class="social-symbol" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="24" height="24" rx="7"/><circle cx="16" cy="16" r="5.5"/><circle cx="23.5" cy="8.7" r="1.2" fill="currentColor" stroke="none"/></svg></span>
+            <span class="social-link-copy"><span class="social-link-name">Instagram</span><span class="social-link-detail">出店情報・活動の様子・最新のお知らせ</span></span><span class="social-link-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="social-link" href="https://lin.ee/58LgzJw" target="_blank" rel="noopener noreferrer" aria-label="公式LINEで鑑定に関するお問い合わせをする（新しいタブ）">
+            <span class="social-symbol" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4C8.8 4 3.5 8.6 3.5 14.5c0 5 4.1 9.1 10 10.2l-.3 4.2 5.4-4.2c5.9-1.1 9.9-5.2 9.9-10.2C28.5 8.6 23.2 4 16 4Z"/><circle cx="10.3" cy="14.7" r="1" fill="currentColor" stroke="none"/><circle cx="16" cy="14.7" r="1" fill="currentColor" stroke="none"/><circle cx="21.7" cy="14.7" r="1" fill="currentColor" stroke="none"/></svg></span>
+            <span class="social-link-copy"><span class="social-link-name">公式LINE</span><span class="social-link-detail">鑑定に関するお問い合わせ・ご相談窓口</span></span><span class="social-link-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
     </section>
   </main>
   <footer class="footer"><a class="brand" href="#top"><span class="sigil">⚵</span><span class="brandname">ASCENDANT JUNO<small>FORTUNE TELLING & SELF DISCOVERY</small></span></a><div class="footer-right">© ASCENDANT JUNO</div></footer>
